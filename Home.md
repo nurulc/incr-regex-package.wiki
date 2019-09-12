@@ -52,3 +52,5 @@ Suppose we have the following regular expression:
 > /Yes|No|Nada|Yep/
 
 The first thing RegExp does is to parse the expression and turn it into a finite state machine
+
+![](../image/example-regexp.svg)
