@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This package is not meant to replace Javascript's regular expression capability. Its purpose is to support some special cases that I have not found in any RegExp library. You can see the demo [here](https://nurulc.github.io). I guarantee, that the demo will not mess up you browser, show any advertising or any other obnoxious stuff.
+This package is not meant to replace Javascript's regular expression capability. Its purpose is to support some special cases that I have not found in any RegExp library. You can see the demo [here](https://nurulc.github.io/rxinput.html). I guarantee, that the demo will not mess up you browser, show any advertising or any other obnoxious stuff.
 
 * Note: _The demo is a good way to try out your own regular expression and to learn about regular expression matching_ 
 
