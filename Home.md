@@ -43,3 +43,10 @@ This package is not meant to replace Javascript's regular expression capability.
 
 JavaScript has a very fast robust [Regular Expression](https://en.wikipedia.org/wiki/Regular_expression) capability. Indeed it is so useful and fast it is used in most string processing applications, parsers... Using regular expressions is usually much faster than iterative character by character processing. Secondly it is quite challenging to build a robust regular expression package. So what foolishness inspired me to build a regular expression parser in JavaScript and why would anybody want to use this. Firstly, this is not intended to be a replacement for JavaScript RegExp. The primary purpose of this package is to do input validation (as you type). 
 
+## How it works
+
+To explain how this regular expression matcher works we have to step back a bit and explain how most matchers work. I will do that with an example.
+
+Suppose we have the following regular expression:
+
+> /Yes|No|Nada|Yep/
