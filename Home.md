@@ -37,7 +37,7 @@ main capabilities of _incr-regexp-package_:
 
 This package is not meant to replace Javascript's regular expression capability. Its purpose is to support some special cases that I have not found in any RegExp library. You can see the demo using the package to build a input validator.
 
-[here](https://nurulc.github.io/rxinput.html). _I guarantee, that the demo will send any data anywhere, will not mess up you browser, show any advertising or do any other obnoxious stuff. Everything runs within the browser and uses the github  server to download html and scripts. One note: If you use the regular expression visualizer, the demo uses a site [https://regexper.com/](/regexp-visualizer.html/#Yes%7CNo%7CNada%7CYep)_
+[here](https://nurulc.github.io/rxinput.html). _I guarantee, that the demo will send any data anywhere, will not mess up you browser, show any advertising or do any other obnoxious stuff. Everything runs within the browser and uses the github  server to download html and scripts. One note: If you use the regular expression visualizer, the demo uses a site [https://regexper.com/](https://nurulc.github.io/regexp-visualizer.html/#Yes%7CNo%7CNada%7CYep)_
 
 * Note: _The demo is a good way to try out your own regular expression and to learn about regular expression matching_ 
 
