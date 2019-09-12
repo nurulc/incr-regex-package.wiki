@@ -50,3 +50,5 @@ To explain how this regular expression matcher works we have to step back a bit 
 Suppose we have the following regular expression:
 
 > /Yes|No|Nada|Yep/
+
+The first thing RegExp does is to parse the expression and turn it into a finite state machine
